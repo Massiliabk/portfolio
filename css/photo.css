@@ -175,28 +175,102 @@
   
   @media (max-width: 900px) {
     .hero {
-      grid-template-columns: 1fr;
-      gap: 2.5rem;
-      padding-top: 7rem;
+      grid-template-columns: minmax(0, 0.95fr) minmax(0, 1.05fr);
+      grid-template-areas:
+        "tag tag"
+        "title title"
+        "role role"
+        "text text"
+        "actions photo";
+      column-gap: 1rem;
+      row-gap: 0;
+      align-items: center;
+      min-height: auto;
+      padding: 6rem 6vw 3rem;
+    }
+  
+    .hero::before {
+      width: 220px;
+      height: 220px;
+      top: 4%;
+      right: -12%;
+      opacity: 0.3;
+    }
+  
+    .hero::after {
+      width: 200px;
+      height: 200px;
+      bottom: 4%;
+      right: auto;
+      left: -12%;
+      opacity: 0.28;
+    }
+  
+    .hero-content {
+      display: contents;
+    }
+  
+    .hero-tag {
+      grid-area: tag;
+    }
+  
+    .hero h1 {
+      grid-area: title;
+      font-size: clamp(2.2rem, 9.5vw, 3.2rem);
+    }
+  
+    .hero-role {
+      grid-area: role;
+    }
+  
+    .hero-text {
+      grid-area: text;
+    }
+  
+    .hero-actions {
+      grid-area: actions;
+      flex-direction: column;
+      align-items: stretch;
+      gap: 0.7rem;
+      margin-top: 1.6rem;
+    }
+  
+    .hero-actions .btn {
+      padding: 0.8rem 0.9rem;
+      font-size: 0.85rem;
+      text-align: center;
     }
   
     .hero-photo {
-      order: -1;
-      width: min(72%, 300px);
+      grid-area: photo;
+      order: 0;
+      display: block;
+      justify-self: stretch;
+      width: 100%;
+      margin-top: 1.2rem;
     }
   
-    .photo-chip.top {
-      left: -6%;
+    .hero-photo::before {
+      inset: -8%;
+      filter: blur(28px);
+      background: radial-gradient(
+        circle at 50% 42%,
+        rgba(176, 38, 255, 0.42),
+        rgba(255, 46, 154, 0.2) 40%,
+        rgba(45, 124, 255, 0.12) 60%,
+        transparent 72%
+      );
     }
   
-    .photo-chip.bottom {
-      right: -6%;
+    .photo-frame {
+      width: 100%;
     }
-  }
   
-  @media (max-width: 600px) {
+    .photo-inner img {
+      filter: drop-shadow(0 12px 22px rgba(176, 38, 255, 0.3));
+    }
+  
     .photo-chip {
-      font-size: 0.68rem;
-      padding: 0.4rem 0.8rem;
+      display: none;
     }
   }
