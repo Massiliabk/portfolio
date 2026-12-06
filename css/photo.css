@@ -1,0 +1,202 @@
+.hero {
+    display: grid;
+    grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr);
+    align-items: center;
+    gap: 3rem;
+  }
+  
+  .hero-content {
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+  }
+  
+  .hero h1 {
+    font-size: clamp(2.6rem, 6.2vw, 5rem);
+  }
+  
+  .hero-photo {
+    position: relative;
+    isolation: isolate;
+    justify-self: center;
+    width: min(100%, 400px);
+    animation: fadeUp 0.9s ease 0.4s both;
+  }
+  
+  .hero-photo::before {
+    content: '';
+    position: absolute;
+    inset: -15%;
+    z-index: -2;
+    border-radius: 50%;
+    background: radial-gradient(
+      circle at 50% 45%,
+      rgba(176, 38, 255, 0.55),
+      rgba(255, 46, 154, 0.28) 38%,
+      rgba(45, 124, 255, 0.18) 58%,
+      transparent 72%
+    );
+    filter: blur(40px);
+    animation: photoGlow 7s ease-in-out infinite;
+  }
+  
+  .hero-photo::after {
+    content: '';
+    position: absolute;
+    top: 46%;
+    left: 50%;
+    z-index: -1;
+    width: 96%;
+    aspect-ratio: 1;
+    border-radius: 50%;
+    border: 1px dashed rgba(255, 46, 154, 0.45);
+    transform: translate(-50%, -50%);
+    pointer-events: none;
+    animation: ringSpin 50s linear infinite;
+  }
+  
+  @keyframes photoGlow {
+    0%,
+    100% {
+      transform: scale(1);
+      opacity: 0.75;
+    }
+    50% {
+      transform: scale(1.08);
+      opacity: 1;
+    }
+  }
+  
+  @keyframes ringSpin {
+    from {
+      transform: translate(-50%, -50%) rotate(0deg);
+    }
+    to {
+      transform: translate(-50%, -50%) rotate(360deg);
+    }
+  }
+  
+  @keyframes photoFloat {
+    0%,
+    100% {
+      transform: translateY(0);
+    }
+    50% {
+      transform: translateY(-12px);
+    }
+  }
+  
+  .photo-frame {
+    position: relative;
+    padding: 0;
+    border-radius: 0;
+    background: none;
+    box-shadow: none;
+    animation: photoFloat 6s ease-in-out infinite;
+  }
+  
+  .photo-inner {
+    position: relative;
+    aspect-ratio: auto;
+    overflow: visible;
+    border-radius: 0;
+    background: none;
+  }
+  
+  .photo-inner img {
+    display: block;
+    width: 100%;
+    height: auto;
+    object-fit: contain;
+    filter: drop-shadow(0 25px 40px rgba(176, 38, 255, 0.35));
+    -webkit-mask-image: linear-gradient(to bottom, #000 78%, transparent 100%);
+    mask-image: linear-gradient(to bottom, #000 78%, transparent 100%);
+    transition: transform 0.8s ease;
+  }
+  
+  .photo-frame:hover .photo-inner img {
+    transform: scale(1.03);
+  }
+  
+  .photo-chip {
+    position: absolute;
+    z-index: 2;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.5rem 0.95rem;
+    border-radius: 999px;
+    font-family: var(--font-mono);
+    font-size: 0.75rem;
+    color: var(--text);
+    white-space: nowrap;
+    background: rgba(14, 12, 29, 0.75);
+    border: 1px solid rgba(255, 255, 255, 0.14);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.35);
+    animation: chipFloat 5s ease-in-out infinite;
+  }
+  
+  .photo-chip::before {
+    content: '';
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: var(--pink);
+    box-shadow: 0 0 10px var(--pink);
+  }
+  
+  .photo-chip.top {
+    top: 9%;
+    left: -14%;
+  }
+  
+  .photo-chip.bottom {
+    bottom: 11%;
+    right: -12%;
+    animation-delay: -2.5s;
+  }
+  
+  .photo-chip.bottom::before {
+    background: var(--blue);
+    box-shadow: 0 0 10px var(--blue);
+  }
+  
+  @keyframes chipFloat {
+    0%,
+    100% {
+      transform: translateY(0);
+    }
+    50% {
+      transform: translateY(-10px);
+    }
+  }
+  
+  @media (max-width: 900px) {
+    .hero {
+      grid-template-columns: 1fr;
+      gap: 2.5rem;
+      padding-top: 7rem;
+    }
+  
+    .hero-photo {
+      order: -1;
+      width: min(72%, 300px);
+    }
+  
+    .photo-chip.top {
+      left: -6%;
+    }
+  
+    .photo-chip.bottom {
+      right: -6%;
+    }
+  }
+  
+  @media (max-width: 600px) {
+    .photo-chip {
+      font-size: 0.68rem;
+      padding: 0.4rem 0.8rem;
+    }
+  }
