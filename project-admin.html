@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dashboard Admin SekeniApp | Massilia Boukari</title>
+  <meta name="description" content="Dashboard admin de SekeniApp : back-office Angular de la plateforme de location, gestion des annonces, des utilisateurs et des rôles.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <canvas id="bg-canvas"></canvas>
+  <div class="cursor-glow"></div>
+
+  <header class="navbar">
+    <a href="index.html" class="logo">&lt;MB /&gt;</a>
+    <nav>
+      <ul class="nav-links">
+        <li><a href="index.html#about">À propos</a></li>
+        <li><a href="index.html#projects">Projets</a></li>
+        <li><a href="index.html#skills">Compétences</a></li>
+        <li><a href="index.html#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="project-hero">
+      <a href="index.html#projects" class="back-link">&larr; Retour aux projets</a>
+      <span class="project-badge">Back-office</span>
+      <h1>Dashboard <span class="gradient-text">Admin</span></h1>
+      <p class="project-lead">
+        Le back-office de SekeniApp : l'espace réservé à l'équipe pour piloter la plateforme de location, gérer les annonces, les utilisateurs et les rôles, sans jamais toucher au code.
+      </p>
+      <ul class="tags">
+        <li>Angular</li>
+        <li>TypeScript</li>
+        <li>SCSS</li>
+        <li>Spring Boot</li>
+        <li>JWT</li>
+        <li>RBAC</li>
+      </ul>
+
+      <div class="meta-grid">
+        <div class="meta-item">
+          <span class="meta-label">Type</span>
+          <span class="meta-value">Back-office web</span>
+        </div>
+        <div class="meta-item">
+          <span class="meta-label">Rôle</span>
+          <span class="meta-value">Direction produit et développement full-stack</span>
+        </div>
+        <div class="meta-item">
+          <span class="meta-label">Plateforme</span>
+          <span class="meta-value">SekeniApp, location inspirée d'Airbnb</span>
+        </div>
+        <div class="meta-item">
+          <span class="meta-label">Statut</span>
+          <span class="meta-value">Déployé sur serveur</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="gallery-section reveal">
+      <div class="carousel large" data-carousel data-lightbox data-thumbs="#admin-thumbs" tabindex="0" aria-label="Captures d'écran du dashboard admin">
+        <div class="carousel-track">
+          <img class="carousel-slide" src="assets/images/captureAdmin/capture1.png" alt="Dashboard admin SekeniApp, capture 1">
+          <img class="carousel-slide" src="assets/images/captureAdmin/capture2.png" alt="Dashboard admin SekeniApp, capture 2">
+          <img class="carousel-slide" src="assets/images/captureAdmin/capture3.png" alt="Dashboard admin SekeniApp, capture 3">
+          <img class="carousel-slide" src="assets/images/captureAdmin/capture4.png" alt="Dashboard admin SekeniApp, capture 4">
+          <img class="carousel-slide" src="assets/images/captureAdmin/capture5.png" alt="Dashboard admin SekeniApp, capture 5">
+        </div>
+        <button class="carousel-btn prev" type="button" aria-label="Capture précédente">&#8249;</button>
+        <button class="carousel-btn next" type="button" aria-label="Capture suivante">&#8250;</button>
+        <span class="carousel-counter">1 / 5</span>
+        <div class="carousel-dots"></div>
+      </div>
+
+      <div class="thumbs" id="admin-thumbs">
+        <button type="button" aria-label="Afficher la capture 1"><img src="assets/images/captureAdmin/capture1.png" alt=""></button>
+        <button type="button" aria-label="Afficher la capture 2"><img src="assets/images/captureAdmin/capture2.png" alt=""></button>
+        <button type="button" aria-label="Afficher la capture 3"><img src="assets/images/captureAdmin/capture3.png" alt=""></button>
+        <button type="button" aria-label="Afficher la capture 4"><img src="assets/images/captureAdmin/capture4.png" alt=""></button>
+        <button type="button" aria-label="Afficher la capture 5"><img src="assets/images/captureAdmin/capture5.png" alt=""></button>
+      </div>
+      <p class="gallery-hint">&gt; Cliquez sur une capture pour l'agrandir</p>
+    </section>
+
+    <section class="section reveal">
+      <h2 class="section-title"><span class="section-index">01</span> Présentation</h2>
+      <div class="detail-text">
+        <p>
+          Toute plateforme en production a besoin d'un back-office : un espace dédié à l'équipe pour gérer le contenu et les accès sans passer par la base de données ni par le code. C'est le rôle de ce dashboard, conçu pour SekeniApp, une plateforme de location de logements inspirée d'Airbnb et pensée pour le marché algérien.
+        </p>
+        <p>
+          Développé en Angular et connecté aux microservices de la plateforme, il centralise la gestion des annonces et des comptes, avec un accès contrôlé par rôle (RBAC).
+        </p>
+        <p>
+          C'est la partie du produit que l'utilisateur final ne voit pas, mais sans laquelle une plateforme ne peut ni grandir ni être exploitée au quotidien.
+        </p>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2 class="section-title reveal"><span class="section-index">02</span> Fonctionnalités</h2>
+      <div class="feature-grid">
+        <div class="feature-card pink reveal">
+          <div class="feature-icon">
+            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+              <path d="M3 11l9-8 9 8"/>
+              <path d="M5 10v10h14V10"/>
+              <path d="M10 20v-6h4v6"/>
+            </svg>
+          </div>
+          <h3>Gestion des annonces</h3>
+          <p>Consultation et gestion des logements publiés, avec la mise en avant « Vedette » qui alimente la page d'accueil du site.</p>
+        </div>
+
+        <div class="feature-card violet reveal">
+          <div class="feature-icon">
+            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+              <circle cx="9" cy="8" r="3.5"/>
+              <path d="M2.5 20c0-3.6 2.9-6 6.5-6s6.5 2.4 6.5 6"/>
+              <circle cx="17" cy="9" r="2.5"/>
+              <path d="M17 14c2.6 0 4.5 1.8 4.5 4.5"/>
+            </svg>
+          </div>
+          <h3>Utilisateurs et rôles</h3>
+          <p>Administration des comptes et des rôles de la plateforme : client, partenaire, mandataire, manager et administrateur.</p>
+        </div>
+
+        <div class="feature-card blue reveal">
+          <div class="feature-icon">
+            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+              <rect x="3" y="5" width="18" height="16" rx="2"/>
+              <path d="M3 10h18M8 3v4M16 3v4"/>
+            </svg>
+          </div>
+          <h3>Réservations</h3>
+          <p>Vue d'ensemble des réservations pour suivre l'activité de la plateforme au quotidien.</p>
+        </div>
+
+        <div class="feature-card pink reveal">
+          <div class="feature-icon">
+            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+              <rect x="2.5" y="5" width="19" height="14" rx="2"/>
+              <path d="M2.5 10h19M6 15h4"/>
+            </svg>
+          </div>
+          <h3>Paiements</h3>
+          <p>Suivi des transactions issues de l'intégration Stripe (dont Stripe Connect) et Chargily (CIB et EDAHABIA).</p>
+        </div>
+
+        <div class="feature-card violet reveal">
+          <div class="feature-icon">
+            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+              <path d="M12 3l8 3v6c0 4.5-3.2 7.8-8 9-4.8-1.2-8-4.5-8-9V6z"/>
+              <path d="M9 12l2 2 4-4"/>
+            </svg>
+          </div>
+          <h3>Sécurité</h3>
+          <p>Authentification JWT, contrôle d'accès par rôle (RBAC) et échanges sécurisés entre les microservices.</p>
+        </div>
+
+        <div class="feature-card blue reveal">
+          <div class="feature-icon">
+            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+              <rect x="3" y="4" width="18" height="16" rx="2"/>
+              <path d="M3 9h18M9 9v11"/>
+            </svg>
+          </div>
+          <h3>Interface claire</h3>
+          <p>Interface Angular pensée pour être prise en main rapidement par une équipe non technique.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2 class="section-title reveal"><span class="section-index">03</span> Architecture</h2>
+      <p class="section-lead reveal">Le dashboard s'intègre dans une plateforme en microservices, où chaque brique a une responsabilité précise.</p>
+      <div class="arch-grid">
+        <div class="arch-node reveal">
+          <span class="arch-name">Site client</span>
+          <span class="arch-tech">Angular</span>
+        </div>
+        <div class="arch-node highlight reveal">
+          <span class="arch-badge">Ce projet</span>
+          <span class="arch-name">Back-office</span>
+          <span class="arch-tech">Angular</span>
+        </div>
+        <div class="arch-node reveal">
+          <span class="arch-name">API principale</span>
+          <span class="arch-tech">Spring Boot</span>
+        </div>
+        <div class="arch-node reveal">
+          <span class="arch-name">Réservations</span>
+          <span class="arch-tech">Laravel</span>
+        </div>
+        <div class="arch-node reveal">
+          <span class="arch-name">Paiement</span>
+          <span class="arch-tech">Spring Boot · Stripe · Chargily</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2 class="section-title reveal"><span class="section-index">04</span> Technologies</h2>
+      <div class="skills-grid">
+        <div class="skill-group pink reveal">
+          <div class="skill-head">
+            <span class="skill-num">01</span>
+            <h3>Front-end</h3>
+          </div>
+          <ul class="tags">
+            <li>Angular</li>
+            <li>TypeScript</li>
+            <li>HTML / CSS / SCSS</li>
+          </ul>
+        </div>
+
+        <div class="skill-group violet wide reveal">
+          <div class="skill-head">
+            <span class="skill-num">02</span>
+            <h3>Back-end</h3>
+          </div>
+          <ul class="tags">
+            <li>Spring Boot</li>
+            <li>Spring Security</li>
+            <li>Spring Data JPA / Hibernate</li>
+            <li>Laravel</li>
+            <li>API REST</li>
+            <li>Microservices</li>
+          </ul>
+        </div>
+
+        <div class="skill-group blue reveal">
+          <div class="skill-head">
+            <span class="skill-num">03</span>
+            <h3>Sécurité</h3>
+          </div>
+          <ul class="tags">
+            <li>JWT</li>
+            <li>RBAC</li>
+          </ul>
+        </div>
+
+        <div class="skill-group pink reveal">
+          <div class="skill-head">
+            <span class="skill-num">04</span>
+            <h3>Données et paiement</h3>
+          </div>
+          <ul class="tags">
+            <li>MySQL</li>
+            <li>Stripe</li>
+            <li>Chargily</li>
+          </ul>
+        </div>
+
+        <div class="skill-group violet reveal">
+          <div class="skill-head">
+            <span class="skill-num">05</span>
+            <h3>Déploiement</h3>
+          </div>
+          <ul class="tags">
+            <li>Docker</li>
+            <li>Linux</li>
+            <li>Apache</li>
+            <li>systemd</li>
+            <li>Git</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="section reveal">
+      <div class="contact-box">
+        <p>Besoin d'un back-office sur mesure pour votre plateforme ? Parlons-en.</p>
+        <div class="contact-actions">
+          <a href="index.html#contact" class="btn btn-primary">Me contacter</a>
+          <a href="index.html#projects" class="btn btn-ghost">Voir les autres projets</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>&copy; 2026 Massilia Boukari. Conçu et développé avec passion.</p>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
