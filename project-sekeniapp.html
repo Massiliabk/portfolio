@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SekeniApp | Massilia Boukari</title>
+  <meta name="description" content="SekeniApp : plateforme de location de logements inspirée d'Airbnb pour le marché algérien, avec recherche multi-critères, carte, réservations et paiements en ligne locaux et internationaux.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <canvas id="bg-canvas"></canvas>
+  <div class="cursor-glow"></div>
+
+  <header class="navbar">
+    <a href="index.html" class="logo">&lt;MB /&gt;</a>
+    <nav>
+      <ul class="nav-links">
+        <li><a href="index.html#about">À propos</a></li>
+        <li><a href="index.html#projects">Projets</a></li>
+        <li><a href="index.html#skills">Compétences</a></li>
+        <li><a href="index.html#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="project-hero">
+      <a href="index.html#projects" class="back-link">&larr; Retour aux projets</a>
+      <span class="project-badge">Projet principal</span>
+      <h1>Sekeni<span class="gradient-text">App</span></h1>
+      <p class="project-lead">
+        Une plateforme de location de logements inspirée d'Airbnb et pensée pour le marché algérien : recherche, réservation et paiement en ligne pour les voyageurs locaux comme étrangers.
+      </p>
+      <ul class="tags">
+        <li>Angular</li>
+        <li>Spring Boot</li>
+        <li>Laravel</li>
+        <li>Stripe</li>
+        <li>Chargily</li>
+        <li>Google Maps</li>
+      </ul>
+      <div class="project-links">
+        <a href="#demo" class="btn btn-ghost">Voir la démo</a>
+        <a href="project-admin.html" class="btn btn-ghost">Dashboard admin</a>
+      </div>
+
+      <div class="meta-grid">
+        <div class="meta-item">
+          <span class="meta-label">Type</span>
+          <span class="meta-value">Plateforme web de location</span>
+        </div>
+        <div class="meta-item">
+          <span class="meta-label">Rôle</span>
+          <span class="meta-value">Direction produit et développement full-stack</span>
+        </div>
+        <div class="meta-item">
+          <span class="meta-label">Contexte</span>
+          <span class="meta-value">Projet de fin d'études et startup</span>
+        </div>
+        <div class="meta-item">
+          <span class="meta-label">Statut</span>
+          <span class="meta-value">Déployé sur serveur</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="gallery-section reveal">
+      <div class="carousel large" data-carousel data-lightbox data-thumbs="#sekeni-thumbs" tabindex="0" aria-label="Captures d'écran de la plateforme SekeniApp">
+        <div class="carousel-track">
+          <img class="carousel-slide" src="assets/images/sekeni/cpt1.png" alt="SekeniApp, capture 1">
+          <img class="carousel-slide" src="assets/images/sekeni/cpt2.png" alt="SekeniApp, capture 2">
+          <img class="carousel-slide" src="assets/images/sekeni/cpt3.png" alt="SekeniApp, capture 3">
+          <img class="carousel-slide" src="assets/images/sekeni/cpt4.png" alt="SekeniApp, capture 4">
+          <img class="carousel-slide" src="assets/images/sekeni/cpt5.png" alt="SekeniApp, capture 5">
+          <img class="carousel-slide" src="assets/images/sekeni/cpt6.png" alt="SekeniApp, capture 6">
+          <img class="carousel-slide" src="assets/images/sekeni/cpt7.png" alt="SekeniApp, capture 7">
+          <img class="carousel-slide" src="assets/images/sekeni/cpt8.png" alt="SekeniApp, capture 8">
+          <img class="carousel-slide" src="assets/images/sekeni/cpt9.png" alt="SekeniApp, capture 9">
+          <img class="carousel-slide" src="assets/images/sekeni/cpt10.png" alt="SekeniApp, capture 10">
+          <img class="carousel-slide" src="assets/images/sekeni/cpt11.png" alt="SekeniApp, capture 11">
+        </div>
+        <button class="carousel-btn prev" type="button" aria-label="Capture précédente">&#8249;</button>
+        <button class="carousel-btn next" type="button" aria-label="Capture suivante">&#8250;</button>
+        <span class="carousel-counter">1 / 11</span>
+        <div class="carousel-dots"></div>
+      </div>
+
+      <div class="thumbs" id="sekeni-thumbs">
+        <button type="button" aria-label="Afficher la capture 1"><img src="assets/images/sekeni/cpt1.png" alt=""></button>
+        <button type="button" aria-label="Afficher la capture 2"><img src="assets/images/sekeni/cpt2.png" alt=""></button>
+        <button type="button" aria-label="Afficher la capture 3"><img src="assets/images/sekeni/cpt3.png" alt=""></button>
+        <button type="button" aria-label="Afficher la capture 4"><img src="assets/images/sekeni/cpt4.png" alt=""></button>
+        <button type="button" aria-label="Afficher la capture 5"><img src="assets/images/sekeni/cpt5.png" alt=""></button>
+        <button type="button" aria-label="Afficher la capture 6"><img src="assets/images/sekeni/cpt6.png" alt=""></button>
+        <button type="button" aria-label="Afficher la capture 7"><img src="assets/images/sekeni/cpt7.png" alt=""></button>
+        <button type="button" aria-label="Afficher la capture 8"><img src="assets/images/sekeni/cpt8.png" alt=""></button>
+        <button type="button" aria-label="Afficher la capture 9"><img src="assets/images/sekeni/cpt9.png" alt=""></button>
+        <button type="button" aria-label="Afficher la capture 10"><img src="assets/images/sekeni/cpt10.png" alt=""></button>
+        <button type="button" aria-label="Afficher la capture 11"><img src="assets/images/sekeni/cpt11.png" alt=""></button>
+      </div>
+      <p class="gallery-hint">&gt; Cliquez sur une capture pour l'agrandir</p>
+    </section>
+
+    <section class="section reveal">
+      <h2 class="section-title"><span class="section-index">01</span> Présentation</h2>
+      <div class="detail-text">
+        <p>
+          SekeniApp est une plateforme de location de logements inspirée d'Airbnb et pensée pour le marché algérien. Elle met en relation des voyageurs et des hôtes, et prend en charge tout le parcours : de la recherche du logement jusqu'au paiement en ligne.
+        </p>
+        <p>
+          Le projet répond à un besoin concret : proposer une expérience moderne de réservation, avec des moyens de paiement adaptés à la fois aux voyageurs locaux (cartes CIB et EDAHABIA) et aux voyageurs étrangers (cartes internationales).
+        </p>
+        <p>
+          SekeniApp est à la fois mon projet de fin d'études et un projet de startup. J'en assure la direction produit et le développement full-stack, en collaboration avec des collègues développeurs sur la partie API.
+        </p>
+      </div>
+    </section>
+
+    <section id="demo" class="section">
+      <h2 class="section-title reveal"><span class="section-index">02</span> Démonstration</h2>
+      <article class="project featured reveal">
+        <div class="project-media">
+          <div class="phone">
+            <div class="phone-screen">
+              <video controls playsinline preload="metadata" poster="assets/images/sekeniapp-poster.jpg">
+                <source src="assets/videos/sekeniapp-demo.mp4" type="video/mp4">
+              </video>
+            </div>
+          </div>
+        </div>
+        <div class="project-info">
+          <span class="project-badge">Vidéo</span>
+          <h3>La plateforme en action</h3>
+          <p>
+            Démonstration vidéo de l'application déployée sur serveur, enregistrée directement depuis un smartphone.
+          </p>
+          <div class="project-links">
+            
+          </div>
+        </div>
+      </article>
+    </section>
+
+    <section class="section">
+      <h2 class="section-title reveal"><span class="section-index">03</span> Fonctionnalités clés</h2>
+      <div class="feature-grid">
+        <div class="feature-card pink reveal">
+          <div class="feature-icon">
+            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+              <circle cx="11" cy="11" r="6.5"/>
+              <path d="M16 16l5 5"/>
+            </svg>
+          </div>
+          <h3>Recherche multi-critères</h3>
+          <p>Recherche des logements par ville, dates, capacité d'accueil et animaux acceptés, avec une barre de recherche guidée étape par étape.</p>
+        </div>
+
+        <div class="feature-card violet reveal">
+          <div class="feature-icon">
+            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+              <path d="M12 21s-7-6.2-7-11.5a7 7 0 0114 0C19 14.8 12 21 12 21z"/>
+              <circle cx="12" cy="9.5" r="2.5"/>
+            </svg>
+          </div>
+          <h3>Recherche sur la carte</h3>
+          <p>Exploration des logements directement sur Google Maps, avec un aperçu de l'annonce au clic sur chaque repère.</p>
+        </div>
+
+        <div class="feature-card blue reveal">
+          <div class="feature-icon">
+            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+              <rect x="5" y="10.5" width="14" height="10" rx="2"/>
+              <path d="M8 10.5V8a4 4 0 018 0v2.5"/>
+            </svg>
+          </div>
+          <h3>Connexion et inscription</h3>
+          <p>Inscription et connexion de deux façons : de manière classique, avec un code d'activation envoyé par e-mail, ou en un clic avec Google.</p>
+        </div>
+
+        <div class="feature-card pink reveal">
+          <div class="feature-icon">
+            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+              <rect x="3" y="5" width="18" height="16" rx="2"/>
+              <path d="M3 10h18M8 3v4M16 3v4"/>
+            </svg>
+          </div>
+          <h3>Gestion des réservations</h3>
+          <p>Réservation en ligne avec suivi pour le voyageur comme pour l'hôte, et règles métier intégrées : un hôte ne peut pas réserver son propre logement.</p>
+        </div>
+
+        <div class="feature-card violet reveal">
+          <div class="feature-icon">
+            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+              <rect x="2.5" y="5" width="19" height="14" rx="2"/>
+              <path d="M2.5 10h19M6 15h4"/>
+            </svg>
+          </div>
+          <h3>Paiement en ligne</h3>
+          <p>Un paiement adapté à chaque voyageur : Chargily (CIB et EDAHABIA) pour les paiements locaux, Stripe pour les cartes internationales, avec prise en charge des remboursements.</p>
+        </div>
+
+        <div class="feature-card blue reveal">
+          <div class="feature-icon">
+            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+              <circle cx="9" cy="8" r="3.5"/>
+              <path d="M2.5 20c0-3.6 2.9-6 6.5-6s6.5 2.4 6.5 6"/>
+              <circle cx="17" cy="9" r="2.5"/>
+              <path d="M17 14c2.6 0 4.5 1.8 4.5 4.5"/>
+            </svg>
+          </div>
+          <h3>Espaces et rôles</h3>
+          <p>Des espaces adaptés aux clients, aux partenaires et à l'équipe, avec un parcours « Devenir hôte » pour publier ses propres logements.</p>
+        </div>
+
+        <div class="feature-card pink reveal">
+          <div class="feature-icon">
+            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+              <path d="M12 20s-7.5-4.6-7.5-10.2A4.3 4.3 0 0112 7.4a4.3 4.3 0 017.5 2.4C19.5 15.4 12 20 12 20z"/>
+            </svg>
+          </div>
+          <h3>Annonces et favoris</h3>
+          <p>Fiches détaillées avec galerie photo, liste de favoris et mise en avant des logements populaires sur la page d'accueil.</p>
+        </div>
+
+        <div class="feature-card violet reveal">
+          <div class="feature-icon">
+            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+              <rect x="7" y="2.5" width="10" height="19" rx="2.5"/>
+              <path d="M11 18.5h2"/>
+            </svg>
+          </div>
+          <h3>Pensée pour le mobile</h3>
+          <p>Une interface travaillée dans le détail pour les smartphones : en-tête, recherche, fiches de logement et pages de connexion.</p>
+        </div>
+
+        <div class="feature-card blue reveal">
+          <div class="feature-icon">
+            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+              <path d="M12 3l8 3v6c0 4.5-3.2 7.8-8 9-4.8-1.2-8-4.5-8-9V6z"/>
+              <path d="M9 12l2 2 4-4"/>
+            </svg>
+          </div>
+          <h3>Sécurité</h3>
+          <p>Authentification JWT, contrôle d'accès par rôle (RBAC) et communications sécurisées entre les microservices.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2 class="section-title reveal"><span class="section-index">04</span> Parcours voyageur</h2>
+      <p class="section-lead reveal">De la première recherche au paiement, le voyageur réserve en quatre étapes.</p>
+      <div class="arch-grid">
+        <div class="arch-node reveal">
+          <span class="arch-name">1. Rechercher</span>
+          <span class="arch-tech">Ville, dates, capacité, animaux</span>
+        </div>
+        <div class="arch-node reveal">
+          <span class="arch-name">2. Choisir</span>
+          <span class="arch-tech">Liste, carte et fiche détaillée</span>
+        </div>
+        <div class="arch-node reveal">
+          <span class="arch-name">3. Réserver</span>
+          <span class="arch-tech">Compte classique ou Google</span>
+        </div>
+        <div class="arch-node reveal">
+          <span class="arch-name">4. Payer</span>
+          <span class="arch-tech">Chargily ou Stripe</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2 class="section-title reveal"><span class="section-index">05</span> Architecture</h2>
+      <p class="section-lead reveal">SekeniApp est construite en microservices : chaque brique a une responsabilité précise et communique avec les autres de façon sécurisée.</p>
+      <div class="arch-grid">
+        <div class="arch-node reveal">
+          <span class="arch-name">Site client</span>
+          <span class="arch-tech">Angular</span>
+        </div>
+        <div class="arch-node reveal">
+          <span class="arch-name">Back-office</span>
+          <span class="arch-tech">Angular</span>
+        </div>
+        <div class="arch-node reveal">
+          <span class="arch-name">API principale</span>
+          <span class="arch-tech">Spring Boot</span>
+        </div>
+        <div class="arch-node reveal">
+          <span class="arch-name">Réservations</span>
+          <span class="arch-tech">Laravel</span>
+        </div>
+        <div class="arch-node reveal">
+          <span class="arch-name">Paiement</span>
+          <span class="arch-tech">Spring Boot · Stripe · Chargily</span>
+        </div>
+      </div>
+      <div class="project-links reveal">
+        <a href="project-admin.html" class="btn btn-ghost">Voir le dashboard admin</a>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2 class="section-title reveal"><span class="section-index">06</span> Technologies</h2>
+      <div class="skills-grid">
+        <div class="skill-group pink reveal">
+          <div class="skill-head">
+            <span class="skill-num">01</span>
+            <h3>Front-end</h3>
+          </div>
+          <ul class="tags">
+            <li>Angular</li>
+            <li>TypeScript</li>
+            <li>HTML / CSS / SCSS</li>
+            <li>Google Maps</li>
+          </ul>
+        </div>
+
+        <div class="skill-group violet wide reveal">
+          <div class="skill-head">
+            <span class="skill-num">02</span>
+            <h3>Back-end</h3>
+          </div>
+          <ul class="tags">
+            <li>Spring Boot</li>
+            <li>Spring Security</li>
+            <li>Spring Data JPA / Hibernate</li>
+            <li>Laravel</li>
+            <li>API REST</li>
+            <li>Microservices</li>
+          </ul>
+        </div>
+
+        <div class="skill-group blue reveal">
+          <div class="skill-head">
+            <span class="skill-num">03</span>
+            <h3>Sécurité et authentification</h3>
+          </div>
+          <ul class="tags">
+            <li>JWT</li>
+            <li>RBAC</li>
+            <li>Google</li>
+            <li>Firebase</li>
+          </ul>
+        </div>
+
+        <div class="skill-group pink reveal">
+          <div class="skill-head">
+            <span class="skill-num">04</span>
+            <h3>Données et paiement</h3>
+          </div>
+          <ul class="tags">
+            <li>MySQL</li>
+            <li>Stripe</li>
+            <li>Chargily</li>
+          </ul>
+        </div>
+
+        <div class="skill-group violet reveal">
+          <div class="skill-head">
+            <span class="skill-num">05</span>
+            <h3>Déploiement</h3>
+          </div>
+          <ul class="tags">
+            <li>Docker</li>
+            <li>Linux</li>
+            <li>Apache</li>
+            <li>systemd</li>
+            <li>Git</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="section reveal">
+      <div class="contact-box">
+        <p>Une plateforme de réservation ou de paiement en ligne à construire ? Parlons-en.</p>
+        <div class="contact-actions">
+          <a href="index.html#contact" class="btn btn-primary">Me contacter</a>
+          <a href="index.html#projects" class="btn btn-ghost">Voir les autres projets</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>&copy; 2026 Massilia Boukari.</p>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
